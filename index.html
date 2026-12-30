@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Kodidhala Supriya — B.Tech CSE (AI & ML) student at SRIT." />
+  <title>Kodidhala Supriya | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme immediately to prevent flash of wrong theme
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "dark" || saved === "light") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">K. Supriya</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light theme">
+        Dark Mode
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Name & Tagline -->
+    <section id="home" class="hero container">
+      <p class="eyebrow">Roll No: 254G1A33H2</p>
+      <h1>Kodidhala Supriya</h1>
+      <p class="tagline">B.Tech CSE (AI &amp; ML) Student &bull; Python, Computer Vision &amp; LLM Builder</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#about" class="btn btn-outline">About Me</a>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p>
+        I am a second-year B.Tech student specializing in Computer Science and Engineering
+        (Artificial Intelligence &amp; Machine Learning) at Srinivasa Ramanujan Institute of Technology (SRIT).
+        I enjoy building practical AI systems, practicing algorithmic problem solving in Python, and exploring
+        quantum computing and Large Language Models. I also serve as an active SW Cadet in the National Cadet Corps (NCC).
+      </p>
+      <ul class="skills-grid" aria-label="Core Skills">
+        <li>Python</li>
+        <li>OpenCV &amp; NumPy</li>
+        <li>AI / ML &amp; LLMs</li>
+        <li>Data Structures</li>
+        <li>Quantum Computing Basics</li>
+        <li>HTML / CSS / JS</li>
+      </ul>
+    </section>
+
+    <!-- 3. Education -->
+    <section id="education" class="section container">
+      <h2>Education</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>B.Tech — CSE (AI &amp; ML)</h3>
+          <p class="meta">Srinivasa Ramanujan Institute of Technology (SRIT), Autonomous &bull; 2025 – Present</p>
+          <p>Affiliated with JNTU Ananthapuramu. Roll Number: 254G1A33H2.</p>
+        </article>
+        <article class="card">
+          <h3>Intermediate (12th)</h3>
+          <p class="meta">Completed</p>
+          <p>Foundation in Mathematics, Physics, and Chemistry; qualified JEE (Main) Paper 1 Session 1.</p>
+        </article>
+        <article class="card">
+          <h3>Secondary School (10th)</h3>
+          <p class="meta">Completed</p>
+          <p>Completed core academic curriculum with strong focus on analytical subjects.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Achievements -->
+    <section id="achievements" class="section container">
+      <h2>Achievements</h2>
+      <ul class="list-cards">
+        <li class="card">
+          <strong>Techfest, IIT Bombay — College Ambassador (2026)</strong>
+          <p>Selected for campus outreach, referrals, and promotional initiatives.</p>
+        </li>
+        <li class="card">
+          <strong>IBM SkillsBuild — AI Fundamentals (2026)</strong>
+          <p>Earned a verified Credly digital credential in Artificial Intelligence fundamentals.</p>
+        </li>
+        <li class="card">
+          <strong>NASA Space Apps Challenge (2025)</strong>
+          <p>Participated in the global hackathon and earned a Participant Certificate.</p>
+        </li>
+        <li class="card">
+          <strong>Saylor Academy — CS250 Python for Data Science</strong>
+          <p>Completed assessment and earned Certificate of Completion.</p>
+        </li>
+        <li class="card">
+          <strong>NCC 'A' Certificate &amp; Active SW Cadet</strong>
+          <p>Active member of the National Cadet Corps and McCarthy Club (ID: MCSPRK137).</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. Projects -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="card-grid">
+        <article class="card project-card">
+          <h3>CLASS-AI — Smart Classroom Attendance</h3>
+          <p>
+            A smart classroom attendance system built with Python (OpenCV, NumPy) processing an existing
+            classroom CCTV camera stream, paired with IBM Granite as the LLM layer.
+          </p>
+          <a href="https://github.com/your-username/class-ai" target="_blank" rel="noopener noreferrer" class="project-link">
+            View Repository &rarr;
+          </a>
+        </article>
+        <article class="card project-card">
+          <h3>The Living Campus — Education Blueprint</h3>
+          <p>
+            An innovation blueprint conceptualizing an augmented-reality and Gemini-powered decentralized
+            city learning ecosystem designed for competitive submission.
+          </p>
+          <a href="https://github.com/your-username/living-campus" target="_blank" rel="noopener noreferrer" class="project-link">
+            View Repository &rarr;
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Kodidhala Supriya &bull; Built for the 45-Minute Portfolio Challenge</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
+
